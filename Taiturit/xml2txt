@@ -1,0 +1,11 @@
+#!/usr/bin/env -S uv run --script
+
+# /// script
+# dependencies = ["parsel"]
+# ///
+
+from parsel import Selector
+
+with open("./ss01-e06.xml") as f:
+    for text in Selector(f.read()).xpath("//div/p"):
+        print(" ".join(span for span in text.xpath("./span//text()").getall()))

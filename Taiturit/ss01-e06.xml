@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt ttp:contentProfiles="http://www.w3.org/ns/ttml/profile/imsc1.1/text" xmlns="http://www.w3.org/ns/ttml" xmlns:nttm="http://www.netflix.com/ns/ttml#metadata" xmlns:tt="http://www.w3.org/ns/ttml" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:xml="http://www.w3.org/XML/1998/namespace" ttp:tickRate="10000000" ttp:timeBase="media" xml:lang="fi">
+<head>
+<metadata nttm:schemaVersion="0" nttm:textType="SUBS" nttm:uuid="9246ed43-6bb0-4aff-802c-72bdd2ca26bf"/>
+<styling>
+<initial tts:backgroundColor="transparent" tts:color="white" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:opacity="1.000" tts:origin="10.000% 10.000%" tts:showBackground="whenActive" tts:textAlign="center" tts:textOutline="black 0.300rh" tts:writingMode="lrtb"/>
+<style xml:id="style1" tts:fontWeight="normal"/>
+</styling>
+<layout>
+<region xml:id="region0" tts:backgroundColor="transparent" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+<region xml:id="region1" tts:backgroundColor="transparent" tts:displayAlign="before" tts:extent="80.000% 80.000%" tts:origin="10.000% 10.000%"/>
+</layout>
+</head>
+<body>
+<div>
+<p xml:id="subtitle1" begin="63750000t" end="82500000t" region="region0"><span style="style1">Netflix-sarja</span></p>
+<p xml:id="subtitle2" begin="124166667t" end="167916667t" region="region0"><span style="style1">Taitu-taiturit!</span><br/><span style="style1">Taitu-taitu-taiturit! Taiturit!</span></p>
+<p xml:id="subtitle3" begin="168750000t" end="225833334t" region="region1"><span style="style1">Hauska tavata! Kiva kun sä</span><br/><span style="style1">tulit! Hei, tää on meidän porukka:</span></p>
+<p xml:id="subtitle4" begin="226666667t" end="236666667t" region="region0"><span style="style1">-Luuli!</span><br/><span style="style1">-Nessi!</span></p>
+<p xml:id="subtitle5" begin="237500000t" end="251250000t" region="region0"><span style="style1">-Kappe!</span><br/><span style="style1">-Ja Kiki!</span></p>
+<p xml:id="subtitle6" begin="252083334t" end="294166667t" region="region0"><span style="style1">Tuu tänne vaan nyt</span><br/><span style="style1">oppimaan. On aika päätä käyttää.</span></p>
+<p xml:id="subtitle7" begin="295416667t" end="341250000t" region="region0"><span style="style1">Ja jossei meiltä onnistu,</span><br/><span style="style1">niin mallia voit näyttää.</span></p>
+<p xml:id="subtitle8" begin="342083334t" end="386666667t" region="region1"><span style="style1">Taitu-taiturit! Taitu-taiturit! Taiturit!</span></p>
+<p xml:id="subtitle9" begin="387500000t" end="425416667t" region="region0"><span style="style1">Kun ensi kertaa törmätään ihka uuteen</span><br/><span style="style1">juttuun, me uudestaan vaan kokeillaan,</span></p>
+<p xml:id="subtitle10" begin="426250000t" end="460000000t" region="region0"><span style="style1">niin kohta se on tuttu!</span></p>
+<p xml:id="subtitle11" begin="470416667t" end="494583334t" region="region0"><span style="style1">Nyt kaikki vaan siis laulamaan!</span></p>
+<p xml:id="subtitle12" begin="495416667t" end="504583334t" region="region0"><span style="style1">-Nytkö?</span><br/><span style="style1">-Jep!</span></p>
+<p xml:id="subtitle13" begin="505416667t" end="517083334t" region="region0"><span style="style1">Hei! Tuu mukaan!</span></p>
+<p xml:id="subtitle14" begin="517916667t" end="587083334t" region="region0"><span style="style1">Taitu-taiturit! Taitu-taiturit! Taiturit!</span><br/><span style="style1">Taitu-taiturit Taitu-taiturit! Taiturit!</span></p>
+<p xml:id="subtitle15" begin="623333334t" end="645000000t" region="region1"><span style="style1">LIIKAA AURINKOA</span></p>
+<p xml:id="subtitle16" begin="710000000t" end="768750000t" region="region1"><span style="style1">Hei, kuka siellä on?</span><br/><span style="style1">Tuu esiin, taituri!</span></p>
+<p xml:id="subtitle17" begin="770000000t" end="810000000t" region="region1"><span style="style1">Kvaak, kvaak! Mä tässä, Kiki!</span></p>
+<p xml:id="subtitle18" begin="810833334t" end="849583334t" region="region1"><span style="style1">Tykkäätkö leikkiä ulkona</span><br/><span style="style1">auringossa? Mä tykkään!</span></p>
+<p xml:id="subtitle19" begin="855416667t" end="911666667t" region="region1"><span style="style1">Mä kerron nyt ekasta kerrasta, kun mun</span><br/><span style="style1">piti mennä ulos aurinkoisena päivänä.</span></p>
+<p xml:id="subtitle20" begin="912500000t" end="927500000t" region="region0"><span style="style1">Ja mä mietin mitä tehdä.</span></p>
+<p xml:id="subtitle21" begin="950833334t" end="1012500000t" region="region0"><span style="style1">Eka kerta on kaikessa.</span><br/><span style="style1">Viis, nel, kol, kaks, yks!</span></p>
+<p xml:id="subtitle22" begin="1044583334t" end="1053750000t" region="region1"><span style="style1">Hei vaan!</span></p>
+<p xml:id="subtitle23" begin="1060000000t" end="1069166667t" region="region1"><span style="style1">Hei vaan!</span></p>
+<p xml:id="subtitle24" begin="1087500000t" end="1098333334t" region="region0"><span style="style1">Hei vaan!</span></p>
+<p xml:id="subtitle25" begin="1099166667t" end="1122916667t" region="region1"><span style="style1">-Ai, kiva. Kiki tuli!</span><br/><span style="style1">-Heippa!</span></p>
+<p xml:id="subtitle26" begin="1123750000t" end="1162916667t" region="region1"><span style="style1">Nessi! Luuli! Aurinko</span><br/><span style="style1">loistaa kuin sitruuna!</span></p>
+<p xml:id="subtitle27" begin="1179583334t" end="1211250000t" region="region0"><span style="style1">Mautsi-vau mikä allasbilesää!</span></p>
+<p xml:id="subtitle28" begin="1227916667t" end="1262916667t" region="region0"><span style="style1">-Toin kellukkeet!</span><br/><span style="style1">-Ja mä toin hellehatun! Enää</span></p>
+<p xml:id="subtitle29" begin="1263750000t" end="1299583334t" region="region0"><span style="style1">tarvitaan yksi juttu ennen kuin mennään</span><br/><span style="style1">ulos.</span></p>
+<p xml:id="subtitle30" begin="1300416667t" end="1317083334t" region="region0"><span style="style1">Ai ankkatanssi?!</span></p>
+<p xml:id="subtitle31" begin="1325416667t" end="1333750000t" region="region0"><span style="style1">Ei.</span></p>
+<p xml:id="subtitle32" begin="1335416667t" end="1348333334t" region="region0"><span style="style1">Uintitreeniä?</span></p>
+<p xml:id="subtitle33" begin="1349166667t" end="1357500000t" region="region0"><span style="style1">Ei.</span></p>
+<p xml:id="subtitle34" begin="1374583334t" end="1393750000t" region="region0"><span style="style1">Aurinkorasvaa!</span></p>
+<p xml:id="subtitle35" begin="1427916667t" end="1443750000t" region="region0"><span style="style1">Haluatteko te tästä?</span></p>
+<p xml:id="subtitle36" begin="1444583334t" end="1467500000t" region="region0"><span style="style1">Joopajoo! Kiitos, Luuli!</span></p>
+<p xml:id="subtitle37" begin="1468333334t" end="1511250000t" region="region0"><span style="style1">Paistaa aurinko, laita rasvaa nyt jo!</span></p>
+<p xml:id="subtitle38" begin="1512083334t" end="1528333334t" region="region0"><span style="style1">Paistaa aurinko…</span></p>
+<p xml:id="subtitle39" begin="1529166667t" end="1547916667t" region="region0"><span style="style1">Laita rasvaa nyt jo.</span></p>
+<p xml:id="subtitle40" begin="1548750000t" end="1557916667t" region="region0"><span style="style1">Tuletteko?</span></p>
+<p xml:id="subtitle41" begin="1558750000t" end="1585833334t" region="region0"><span style="style1">Nyt mennään polskimaan!</span></p>
+<p xml:id="subtitle42" begin="1586666667t" end="1596666667t" region="region0"><span style="style1">Kvaak, kvaak.</span></p>
+<p xml:id="subtitle43" begin="1603750000t" end="1658750000t" region="region0"><span style="style1">Etkö laita aurinkorasvaa,</span><br/><span style="style1">Kiki? Kannattaa varoa aurinkoa.</span></p>
+<p xml:id="subtitle44" begin="1659583334t" end="1693750000t" region="region0"><span style="style1">-Mähän rakastan aurinkoa.</span><br/><span style="style1">-Niin, mut jos et suojaudu</span></p>
+<p xml:id="subtitle45" begin="1694583334t" end="1728333334t" region="region0"><span style="style1">siltä, aurinko saattaa polttaa!</span></p>
+<p xml:id="subtitle46" begin="1729166667t" end="1796250000t" region="region0"><span style="style1">Eikä se tunnu kivalta. Sitten</span><br/><span style="style1">ihoa alkaa kuumottaa, ja kutittaa.</span></p>
+<p xml:id="subtitle47" begin="1797083334t" end="1846666667t" region="region0"><span style="style1">Ja sattuu! Joten kannattaa</span><br/><span style="style1">laittaa tätä ennen kuin menet.</span></p>
+<p xml:id="subtitle48" begin="1847500000t" end="1875416667t" region="region0"><span style="style1">Mutta allasbileet alkoivat jo!</span></p>
+<p xml:id="subtitle49" begin="1877083334t" end="1938333334t" region="region0"><span style="style1">Haluan heti leikkimään ulos!</span><br/><span style="style1">Mutta en haluaisi polttaa ihoani.</span></p>
+<p xml:id="subtitle50" begin="1939166667t" end="1957083334t" region="region0"><span style="style1">Mitähän teen nyt?</span></p>
+<p xml:id="subtitle51" begin="1963333334t" end="2015416667t" region="region0"><span style="style1">Tää taitu-taituri nyt miettii mitä teen?</span></p>
+<p xml:id="subtitle52" begin="2016250000t" end="2032083334t" region="region0"><span style="style1">Piirrän vaihtoehdot.</span></p>
+<p xml:id="subtitle53" begin="2032916667t" end="2082500000t" region="region0"><span style="style1">Mä voisin jäädä laittamaan</span><br/><span style="style1">aurinkorasvaa, ennen kuin menen ulos.</span></p>
+<p xml:id="subtitle54" begin="2095833334t" end="2147916667t" region="region0"><span style="style1">Tai mä voisin lähteä</span><br/><span style="style1">pihalle nyt, ilman mitään rasvaa.</span></p>
+<p xml:id="subtitle55" begin="2155416667t" end="2168333334t" region="region0"><span style="style1">Mitä teen nyt?</span></p>
+<p xml:id="subtitle56" begin="2186666667t" end="2234166667t" region="region0"><span style="style1">Kokeilen… mennä ulos ilman aurinkorasvaa.</span></p>
+<p xml:id="subtitle57" begin="2261666667t" end="2287083334t" region="region0"><span style="style1">Otatko aurinkorasvaa, Kiki?</span></p>
+<p xml:id="subtitle58" begin="2287916667t" end="2300416667t" region="region0"><span style="style1">Ei kiitos!</span></p>
+<p xml:id="subtitle59" begin="2301250000t" end="2320416667t" region="region0"><span style="style1">Ootko super-hyper-varma?</span></p>
+<p xml:id="subtitle60" begin="2321250000t" end="2342500000t" region="region0"><span style="style1">Olen ihan varmasti varma.</span></p>
+<p xml:id="subtitle61" begin="2362083334t" end="2370416667t" region="region0"><span style="style1">Hups.</span></p>
+<p xml:id="subtitle62" begin="2491666667t" end="2526666667t" region="region0"><span style="style1">Huh. Kylläpä paistaa! Onpa kuuma.</span></p>
+<p xml:id="subtitle63" begin="2542916667t" end="2587916667t" region="region0"><span style="style1">Ohoh! Vau mitä palmuja! Ja musiikkia!</span></p>
+<p xml:id="subtitle64" begin="2588750000t" end="2616250000t" region="region0"><span style="style1">Ja- Oih! Kivan vilpoisaa!</span></p>
+<p xml:id="subtitle65" begin="2629166667t" end="2662500000t" region="region0"><span style="style1">Loistobileet; mautsimau-vau!</span></p>
+<p xml:id="subtitle66" begin="2669166667t" end="2689583334t" region="region0"><span style="style1">Kivaa allasbilepäivää!</span></p>
+<p xml:id="subtitle67" begin="2720000000t" end="2733750000t" region="region0"><span style="style1">Heippahei!</span></p>
+<p xml:id="subtitle68" begin="2734583334t" end="2766250000t" region="region0"><span style="style1">-Hei Kassu ja Kappe!</span><br/><span style="style1">-Hei vaan, Taiturit!</span></p>
+<p xml:id="subtitle69" begin="2767083334t" end="2778750000t" region="region0"><span style="style1">-On tosi aurinkoinen päivä!</span><br/><span style="style1">-Niin!</span></p>
+<p xml:id="subtitle70" begin="2779583334t" end="2787916667t" region="region0"><span style="style1">Joo!</span></p>
+<p xml:id="subtitle71" begin="2800833334t" end="2820416667t" region="region0"><span style="style1">Hei, hei, hei! Heitä mulle!</span></p>
+<p xml:id="subtitle72" begin="2845000000t" end="2878750000t" region="region0"><span style="style1">Hip, hop, hoi, käsi pompottaa voi!</span></p>
+<p xml:id="subtitle73" begin="2879583334t" end="2919166667t" region="region0"><span style="style1">Hip, hop, hoi, pää pompottaa voi!</span></p>
+<p xml:id="subtitle74" begin="2931666667t" end="2946250000t" region="region0"><span style="style1">Nyt Kikin vuoro!</span></p>
+<p xml:id="subtitle75" begin="2947083334t" end="2960000000t" region="region0"><span style="style1">Hip, hop.</span></p>
+<p xml:id="subtitle76" begin="2979583334t" end="3017083334t" region="region0"><span style="style1">Iho alkaa tuntua… kuumalta!</span></p>
+<p xml:id="subtitle77" begin="3029166667t" end="3057916667t" region="region0"><span style="style1">Hei! Mennään jo uimaan.</span></p>
+<p xml:id="subtitle78" begin="3058750000t" end="3075416667t" region="region0"><span style="style1">Nyt hop hop vauhtiin!</span></p>
+<p xml:id="subtitle79" begin="3076250000t" end="3087916667t" region="region0"><span style="style1">Joo, mennään!</span></p>
+<p xml:id="subtitle80" begin="3110000000t" end="3154166667t" region="region0"><span style="style1">Kaikki huutaa jee-ee!</span><br/><span style="style1">Ja hyppää altaase-een!</span></p>
+<p xml:id="subtitle81" begin="3155000000t" end="3175416667t" region="region0"><span style="style1">-Jeeee!</span><br/><span style="style1">-Jeee!</span></p>
+<p xml:id="subtitle82" begin="3214166667t" end="3246250000t" region="region1"><span style="style1">-Lits-läts-lots!</span><br/><span style="style1">-(Nauru</span></p>
+<p xml:id="subtitle83" begin="3247083334t" end="3279166667t" region="region0"><span style="style1">Varo! Nyt tulee aalto!</span></p>
+<p xml:id="subtitle84" begin="3297500000t" end="3305833334t" region="region0"><span style="style1">Auts.</span></p>
+<p xml:id="subtitle85" begin="3308333334t" end="3328333334t" region="region0"><span style="style1">Mitä nyt? Mikset leiki?</span></p>
+<p xml:id="subtitle86" begin="3329166667t" end="3373333334t" region="region0"><span style="style1">Onko kaikki ihan hyvin?</span><br/><span style="style1">Eikö sulla oo hauskaa?</span></p>
+<p xml:id="subtitle87" begin="3374166667t" end="3412500000t" region="region1"><span style="style1">No, ihoa polttaa, ja vähän sattuu myös.</span></p>
+<p xml:id="subtitle88" begin="3413333334t" end="3458750000t" region="region0"><span style="style1">Siis tästä, ja tästä. Ja tästä!</span></p>
+<p xml:id="subtitle89" begin="3460000000t" end="3480416667t" region="region0"><span style="style1">Ja kaikkialta!</span></p>
+<p xml:id="subtitle90" begin="3484166667t" end="3534583334t" region="region0"><span style="style1">Hei, Kiki. Nyt olet</span><br/><span style="style1">tainnut jo vähäsen palaa.</span></p>
+<p xml:id="subtitle91" begin="3545000000t" end="3567916667t" region="region0"><span style="style1">Ai palaa! En kai!</span></p>
+<p xml:id="subtitle92" begin="3574583334t" end="3599583334t" region="region0"><span style="style1">Auts! Auts! Auts!</span></p>
+<p xml:id="subtitle93" begin="3610000000t" end="3653750000t" region="region0"><span style="style1">Ääh. Näytän vähän… palaneelta.</span></p>
+<p xml:id="subtitle94" begin="3656666667t" end="3716250000t" region="region0"><span style="style1">Oijoi. Nyt sattuu! Mä en</span><br/><span style="style1">laittanut aurinkorasvaa!</span></p>
+<p xml:id="subtitle95" begin="3717083334t" end="3770833334t" region="region0"><span style="style1">Oiskohan pitänyt- Äh, ois</span><br/><span style="style1">tosiaan pitänyt kokeilla jotain muuta.</span></p>
+<p xml:id="subtitle96" begin="3771666667t" end="3820000000t" region="region0"><span style="style1">Tää taitu-taituri nyt miettii mitä teen?</span></p>
+<p xml:id="subtitle97" begin="3826250000t" end="3845416667t" region="region0"><span style="style1">Piirrän vaihtoehdot.</span></p>
+<p xml:id="subtitle98" begin="3846250000t" end="3884166667t" region="region0"><span style="style1">Kokeilin leikkiä</span><br/><span style="style1">ulkona ilman aurinkorasvaa.</span></p>
+<p xml:id="subtitle99" begin="3885000000t" end="3925833334t" region="region0"><span style="style1">Mut siitä saikin</span><br/><span style="style1">autsis-vaivan. Eli se ei toiminut.</span></p>
+<p xml:id="subtitle100" begin="3933333334t" end="3982083334t" region="region0"><span style="style1">Mut en kokeillut laittaa</span><br/><span style="style1">aurinkorasvaa ennen kuin menin ulos.</span></p>
+<p xml:id="subtitle101" begin="3982916667t" end="3999583334t" region="region0"><span style="style1">Yritetään uusiksi.</span></p>
+<p xml:id="subtitle102" begin="4018750000t" end="4087916667t" region="region0"><span style="style1">Erehdyksestä mä oppia aina saan. Nyt</span><br/><span style="style1">vaan taaksepäin, niin koetan uudestaan!</span></p>
+<p xml:id="subtitle103" begin="4144166667t" end="4166250000t" region="region0"><span style="style1">Noh, mihin jäätiinkään?</span></p>
+<p xml:id="subtitle104" begin="4167083334t" end="4207500000t" region="region0"><span style="style1">Ai niin, meidänhän piti</span><br/><span style="style1">lähteä pihalle leikkimään.</span></p>
+<p xml:id="subtitle105" begin="4208333334t" end="4267916667t" region="region0"><span style="style1">Muut laittoivat aurinkorasvaa,</span><br/><span style="style1">eikä mun… iho ollut palanut.</span></p>
+<p xml:id="subtitle106" begin="4268750000t" end="4287916667t" region="region0"><span style="style1">Ei anneta sen palaa.</span></p>
+<p xml:id="subtitle107" begin="4288750000t" end="4308333334t" region="region0"><span style="style1">Otatko aurinkorasvaa, Kiki?</span></p>
+<p xml:id="subtitle108" begin="4309583334t" end="4344166667t" region="region0"><span style="style1">Oikeastaan se oiskin huisia, koska</span><br/><span style="style1">tahdon, että iho pysyy terveenä eikä</span></p>
+<p xml:id="subtitle109" begin="4345000000t" end="4356666667t" region="region0"><span style="style1">kipeänä.</span></p>
+<p xml:id="subtitle110" begin="4382500000t" end="4413333334t" region="region0"><span style="style1">Kiitos. Onko se limaista?</span></p>
+<p xml:id="subtitle111" begin="4419166667t" end="4469166667t" region="region0"><span style="style1">Ei mun mielestäni! Vaan vähän kuin</span><br/><span style="style1">rasvaa, jota laitan kylvyn jälkeen.</span></p>
+<p xml:id="subtitle112" begin="4470000000t" end="4504583334t" region="region0"><span style="style1">Hei, ja sillä voi tehdä kuvioita.</span></p>
+<p xml:id="subtitle113" begin="4520833334t" end="4541666667t" region="region0"><span style="style1">Paistaa aurinko.</span></p>
+<p xml:id="subtitle114" begin="4542500000t" end="4562500000t" region="region0"><span style="style1">Laita rasvaa nyt jo.</span></p>
+<p xml:id="subtitle115" begin="4583333334t" end="4599166667t" region="region0"><span style="style1">Se tuoksuu rannalta!</span></p>
+<p xml:id="subtitle116" begin="4626250000t" end="4636666667t" region="region0"><span style="style1">Vau, kukka!</span></p>
+<p xml:id="subtitle117" begin="4647500000t" end="4673333334t" region="region0"><span style="style1">Katso! Mä tein sitruunan!</span></p>
+<p xml:id="subtitle118" begin="4702916667t" end="4740833334t" region="region0"><span style="style1">Hei! Onko kukaan nähnyt Nessiä?</span></p>
+<p xml:id="subtitle119" begin="4807083334t" end="4828750000t" region="region0"><span style="style1">Hei, en ihan yllä tuonne.</span></p>
+<p xml:id="subtitle120" begin="4829583334t" end="4854166667t" region="region0"><span style="style1">Mä autan! Helppo homma!</span></p>
+<p xml:id="subtitle121" begin="4860000000t" end="4878750000t" region="region0"><span style="style1">Kiitos apukäsistä, Kiki.</span></p>
+<p xml:id="subtitle122" begin="4879583334t" end="4896666667t" region="region0"><span style="style1">Taituriin voi luottaa.</span></p>
+<p xml:id="subtitle123" begin="4909166667t" end="4936250000t" region="region0"><span style="style1">Nyt on allasbileiden aika.</span></p>
+<p xml:id="subtitle124" begin="5008750000t" end="5042916667t" region="region0"><span style="style1">Heippa, aurinko! Olen valmiina nyt!</span></p>
+<p xml:id="subtitle125" begin="5081666667t" end="5117083334t" region="region0"><span style="style1">-Heippahei!</span><br/><span style="style1">-Hauskaa allasbilepäivää!</span></p>
+<p xml:id="subtitle126" begin="5117916667t" end="5151250000t" region="region0"><span style="style1">-Heippa, taiturit!</span><br/><span style="style1">-On tosi aurinkoinen päivä!</span></p>
+<p xml:id="subtitle127" begin="5152083334t" end="5186666667t" region="region0"><span style="style1">No tosiaan! Siksi pitääkin muistaa…</span></p>
+<p xml:id="subtitle128" begin="5187500000t" end="5224166667t" region="region0"><span style="style1">Paistaa aurinko. Laita rasvaa nyt jo.</span></p>
+<p xml:id="subtitle129" begin="5237083334t" end="5247500000t" region="region0"><span style="style1">No tietty!</span></p>
+<p xml:id="subtitle130" begin="5291250000t" end="5302083334t" region="region0"><span style="style1">-Nyt uimaan!</span><br/><span style="style1">-Joo!</span></p>
+<p xml:id="subtitle131" begin="5302916667t" end="5311250000t" region="region0"><span style="style1">Joo!</span></p>
+<p xml:id="subtitle132" begin="5323333334t" end="5345000000t" region="region0"><span style="style1">Lits-läts-lots!</span></p>
+<p xml:id="subtitle133" begin="5360000000t" end="5383333334t" region="region0"><span style="style1">Varo! Nyt tulee aalto!</span></p>
+<p xml:id="subtitle134" begin="5384166667t" end="5394166667t" region="region0"><span style="style1">-Jahuu!</span><br/><span style="style1">-Jahuu!</span></p>
+<p xml:id="subtitle135" begin="5395000000t" end="5403333334t" region="region0"><span style="style1">Jee!</span></p>
+<p xml:id="subtitle136" begin="5405833334t" end="5457500000t" region="region0"><span style="style1">Nyt tulee toinen aalto!</span><br/><span style="style1">Varos vaan, Nessukka!</span></p>
+<p xml:id="subtitle137" begin="5469166667t" end="5481666667t" region="region0"><span style="style1">-Jee!</span><br/><span style="style1">-Jee!</span></p>
+<p xml:id="subtitle138" begin="5503333334t" end="5557916667t" region="region0"><span style="style1">No niin, taitokamut! Nyt me</span><br/><span style="style1">tehdään koko Taitolan suurin aalto!</span></p>
+<p xml:id="subtitle139" begin="5567083334t" end="5606666667t" region="region0"><span style="style1">-Oo.</span><br/><span style="style1">-Tullaan! Aallot on kivoja!</span></p>
+<p xml:id="subtitle140" begin="5662916667t" end="5680833334t" region="region0"><span style="style1">-Ihan huippua!</span><br/><span style="style1">-Nastaa!</span></p>
+<p xml:id="subtitle141" begin="5681666667t" end="5693750000t" region="region0"><span style="style1">-Jahuu!</span><br/><span style="style1">-Jahuu!</span></p>
+<p xml:id="subtitle142" begin="5694583334t" end="5702916667t" region="region0"><span style="style1">Jee!</span></p>
+<p xml:id="subtitle143" begin="5723333334t" end="5733333334t" region="region0"><span style="style1">Hiihii!</span></p>
+<p xml:id="subtitle144" begin="5766666667t" end="5775416667t" region="region0"><span style="style1">Jihuu!</span></p>
+<p xml:id="subtitle145" begin="5802083334t" end="5828750000t" region="region0"><span style="style1">Olen loiskintarobo.</span></p>
+<p xml:id="subtitle146" begin="5829583334t" end="5872500000t" region="region0"><span style="style1">Sa-moin. Olen</span><br/><span style="style1">lois-ke-botti. Lits-läts-lots.</span></p>
+<p xml:id="subtitle147" begin="5880000000t" end="5949166667t" region="region0"><span style="style1">Olen loiskijadinosaurus!</span><br/><span style="style1">Siis loiskusaurus! Raaah!</span></p>
+<p xml:id="subtitle148" begin="5981250000t" end="6028333334t" region="region0"><span style="style1">Onko jokin vialla,</span><br/><span style="style1">Kiki? Paloiko Kikin iho?</span></p>
+<p xml:id="subtitle149" begin="6029166667t" end="6064166667t" region="region0"><span style="style1">En mä usko. Hän laittoi aurinkorasvaa.</span></p>
+<p xml:id="subtitle150" begin="6065000000t" end="6090000000t" region="region0"><span style="style1">-Ei limua tänään!</span><br/><span style="style1">-Tuolla hän on!</span></p>
+<p xml:id="subtitle151" begin="6090833334t" end="6150833334t" region="region0"><span style="style1">Mutta mulla on…</span><br/><span style="style1">sitruunajäätä! Kuka haluaa?</span></p>
+<p xml:id="subtitle152" begin="6151666667t" end="6170416667t" region="region0"><span style="style1">-Minä!</span><br/><span style="style1">-Minä!</span></p>
+<p xml:id="subtitle153" begin="6210833334t" end="6232500000t" region="region0"><span style="style1">Mmm! Sitruunaista!</span></p>
+<p xml:id="subtitle154" begin="6233333334t" end="6249166667t" region="region0"><span style="style1">Mehujäistä!</span></p>
+<p xml:id="subtitle155" begin="6252083334t" end="6267916667t" region="region0"><span style="style1">Nam. Hyvää!</span></p>
+<p xml:id="subtitle156" begin="6285416667t" end="6324583334t" region="region0"><span style="style1">Ollaan ulkoitu kauan.</span><br/><span style="style1">Ja me käytiin uimassa.</span></p>
+<p xml:id="subtitle157" begin="6325416667t" end="6389166667t" region="region0"><span style="style1">Joten lisätään</span><br/><span style="style1">aurinkorasvaa. Helppoa kuin helteenteko.</span></p>
+<p xml:id="subtitle158" begin="6472500000t" end="6530416667t" region="region0"><span style="style1">Kun on kaunis hellesää,</span><br/><span style="style1">tietty ulos me halutaan.</span></p>
+<p xml:id="subtitle159" begin="6535833334t" end="6592083334t" region="region0"><span style="style1">Silloin rasvaa laitellaan,</span><br/><span style="style1">jotta suojaan ihon saan.</span></p>
+<p xml:id="subtitle160" begin="6592916667t" end="6655000000t" region="region0"><span style="style1">Nyt rasvaa kasvot,</span><br/><span style="style1">käpälät ja koivet, varpaat nuo.</span></p>
+<p xml:id="subtitle161" begin="6655833334t" end="6719166667t" region="region0"><span style="style1">Hei, rasvaa selkä</span><br/><span style="style1">kokonaan, ja muista kärsä tuo.</span></p>
+<p xml:id="subtitle162" begin="6720000000t" end="6760000000t" region="region0"><span style="style1">Niin paahteessa sä oot turvassa.</span></p>
+<p xml:id="subtitle163" begin="6816250000t" end="6842083334t" region="region0"><span style="style1">Sainkin jo paahteesta tarpeekseni.</span></p>
+<p xml:id="subtitle164" begin="6842916667t" end="6881250000t" region="region0"><span style="style1">Joten siirsin allasbileet –</span><br/><span style="style1">tuolta ulkoa tänne hissiin!</span></p>
+<p xml:id="subtitle165" begin="6900000000t" end="6940833334t" region="region0"><span style="style1">Nyt alla- Eikun, nyt hissibileet!</span></p>
+<p xml:id="subtitle166" begin="6957083334t" end="6993333334t" region="region0"><span style="style1">Tänään laitoin eka</span><br/><span style="style1">kerran itse aurinkorasvaa.</span></p>
+<p xml:id="subtitle167" begin="6994166667t" end="7053750000t" region="region0"><span style="style1">Ja onneksi laitoin, sillä pääsin</span><br/><span style="style1">leikkimään ulos enkä palanutkaan yhtään.</span></p>
+<p xml:id="subtitle168" begin="7079583334t" end="7110000000t" region="region0"><span style="style1">Hei, mä sainkin taitomerkin! Huimaa!</span></p>
+<p xml:id="subtitle169" begin="7118333334t" end="7170416667t" region="region0"><span style="style1">Ensi kerralla kun tahdot ulos</span><br/><span style="style1">kesäpäivänä, niin mitähän voit tehdä?</span></p>
+</div>
+</body>
+</tt>
